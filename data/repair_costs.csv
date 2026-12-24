@@ -1,0 +1,10 @@
+category,fault,cost_min_inr,cost_max_inr,grade_after_repair
+phone,screen_crack,1200,2800,B
+phone,battery_weak,800,2000,B
+phone,charging_port,400,900,B
+phone,water_damage,2000,6000,C
+laptop,hinge_broken,1200,3000,B
+laptop,battery_dead,2500,5000,B
+laptop,slow_storage,2000,3500,B
+laptop,keyboard_fault,1500,3500,B
+

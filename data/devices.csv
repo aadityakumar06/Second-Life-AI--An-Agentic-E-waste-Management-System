@@ -1,0 +1,9 @@
+device_class,category,tier,new_price_inr,weight_kg
+phone_budget,phone,budget,10000,0.19
+phone_mid,phone,mid,20000,0.19
+phone_flagship,phone,flagship,60000,0.20
+tablet_mid,tablet,mid,25000,0.50
+laptop_budget,laptop,budget,35000,1.80
+laptop_mid,laptop,mid,60000,1.60
+earbuds,accessory,any,3000,0.05
+

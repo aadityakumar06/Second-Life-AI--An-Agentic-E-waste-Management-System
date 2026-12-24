@@ -1,0 +1,52 @@
+{
+  "case_id": "TC4",
+  "input_type": "device",
+  "device": {
+    "category": "accessory",
+    "device_class": "earbuds",
+    "part_type": null,
+    "age_years": 3.0,
+    "confidence": 0.85
+  },
+  "hazard": {
+    "present": false,
+    "type": null,
+    "advice": null
+  },
+  "condition": {
+    "grade": "C",
+    "faults": [],
+    "damaged_parts": []
+  },
+  "estimates": {
+    "as_is_value_inr": 450,
+    "repair_cost_inr": null,
+    "after_repair_value_inr": null,
+    "net_gain_inr": null,
+    "part_value_inr": null
+  },
+  "harvest": {
+    "parts": [],
+    "total_value_inr": null
+  },
+  "decision": {
+    "path": "donate",
+    "reason": "The earbuds in grade C with an as-is value of Rs 450 fall below the resale floor, making them ideal for social donation."
+  },
+  "action": {
+    "type": "ngo_match",
+    "partner_ids": [
+      "P03"
+    ],
+    "draft": "Dear Vidya Devices Trust team, We are writing to offer a pair of earbuds in Grade C condition for your consideration. Although they show some signs of wear, the device is fully functional with no reported faults, making it suitable for educational or daily use. We would love to donate this item to support your initiatives and would like to arrange a convenient pickup. Please let us know when you might be available to collect it. Thank you for your time and continued efforts."
+  },
+  "data_safety_checklist": [
+    "Unpair the accessory from all connected phones, computers, and devices."
+  ],
+  "approval": {
+    "status": "approved"
+  },
+  "impact": {
+    "weight_diverted_kg": 0.05
+  }
+}

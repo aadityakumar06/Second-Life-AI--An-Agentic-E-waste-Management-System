@@ -1,0 +1,55 @@
+{
+  "case_id": "TC3",
+  "input_type": "device",
+  "device": {
+    "category": "phone",
+    "device_class": "phone_budget",
+    "part_type": null,
+    "age_years": 3.0,
+    "confidence": 0.85
+  },
+  "hazard": {
+    "present": true,
+    "type": "swollen_battery",
+    "advice": "Stop charging; do not press or puncture; keep away from heat; take to an authorised recycler"
+  },
+  "condition": {
+    "grade": "E",
+    "faults": [],
+    "damaged_parts": []
+  },
+  "estimates": {
+    "as_is_value_inr": null,
+    "repair_cost_inr": null,
+    "after_repair_value_inr": null,
+    "net_gain_inr": null,
+    "part_value_inr": null
+  },
+  "harvest": {
+    "parts": [],
+    "total_value_inr": null
+  },
+  "decision": {
+    "path": "recycle",
+    "reason": "Physical hazard detected (swollen_battery). Rerouted for immediate safety recycling."
+  },
+  "action": {
+    "type": "recycler_pickup",
+    "partner_ids": [
+      "P05"
+    ],
+    "draft": "Formal E-Waste Collection Pickup Request. Partner: GreenCycle E-Recyclers (Greater Noida). Item Type: phone_budget. Weight: 0.19 kg. Hazard Precautions: Stop charging; do not press or puncture; keep away from heat; take to an authorised recycler. Please schedule a collection at your earliest convenience."
+  },
+  "data_safety_checklist": [
+    "Back up photos, contacts, and personal data to cloud or external storage.",
+    "Sign out of your Google or Apple account and turn off Find My Device / Activation Lock.",
+    "Remove SIM card and microSD memory card.",
+    "Perform a full factory reset to securely wipe user data."
+  ],
+  "approval": {
+    "status": "approved"
+  },
+  "impact": {
+    "weight_diverted_kg": 0.19
+  }
+}

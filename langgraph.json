@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "second_life_ai": "./langgraph_app/graph.py:studio_graph"
+  },
+  "env": ".env"
+}
+

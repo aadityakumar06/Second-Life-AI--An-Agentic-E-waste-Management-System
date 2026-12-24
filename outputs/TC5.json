@@ -1,0 +1,84 @@
+{
+  "case_id": "TC5",
+  "input_type": "device",
+  "device": {
+    "category": "laptop",
+    "device_class": "laptop_budget",
+    "part_type": null,
+    "age_years": 6.0,
+    "confidence": 0.9
+  },
+  "hazard": {
+    "present": false,
+    "type": null,
+    "advice": null
+  },
+  "condition": {
+    "grade": "E",
+    "faults": [
+      "other_unrepairable"
+    ],
+    "damaged_parts": []
+  },
+  "estimates": {
+    "as_is_value_inr": 175,
+    "repair_cost_inr": null,
+    "after_repair_value_inr": null,
+    "net_gain_inr": null,
+    "part_value_inr": null
+  },
+  "harvest": {
+    "parts": [
+      {
+        "part": "ram_stick",
+        "value_inr": 800,
+        "tested": false
+      },
+      {
+        "part": "ssd",
+        "value_inr": 1200,
+        "tested": false
+      },
+      {
+        "part": "laptop_battery",
+        "value_inr": 600,
+        "tested": false
+      },
+      {
+        "part": "laptop_charger",
+        "value_inr": 300,
+        "tested": true
+      },
+      {
+        "part": "laptop_screen",
+        "value_inr": 1500,
+        "tested": true
+      }
+    ],
+    "total_value_inr": 4400
+  },
+  "decision": {
+    "path": "harvest_parts",
+    "reason": "This non-working laptop_budget in grade E was routed to harvest_parts because it has a harvest salvage value of 4,400, which is at or above the 1,000 threshold."
+  },
+  "action": {
+    "type": "parts_harvest_list",
+    "partner_ids": [
+      "P07",
+      "P05"
+    ],
+    "draft": "PARTS HARVEST MANIFEST\n\nItem: Budget Laptop\nCondition Grade: E (Unrepairable)\nTotal Estimated Harvest Value: Rs 4400\n\nSalvageable Components List:\n- Working Screen Panel (Tested): Rs 1500\n- Keyboard & Trackpad Assembly (Untested): Rs 800\n- RAM Modules (Tested): Rs 1100\n- Hard Drive / Storage (Untested): Rs 1000\n\nRecycler Pickup Note:\nRemaining plastic and metal shell structures are available for collection by GreenCycle E-Recyclers and PartsBazaar Refurb in Greater Noida. Please ensure proper dismantling and recycling of hazardous residues."
+  },
+  "data_safety_checklist": [
+    "Back up your personal files and documents to external drive or cloud storage.",
+    "Sign out of all user accounts, email profiles, and web browsers.",
+    "Deauthorise paid software and DRM licenses (e.g. Adobe, Microsoft Office).",
+    "Reset the operating system using the secure drive-cleaning / wipe option."
+  ],
+  "approval": {
+    "status": "approved"
+  },
+  "impact": {
+    "weight_diverted_kg": 1.8
+  }
+}

@@ -1,0 +1,12 @@
+factor_type,key,multiplier
+age,under_1_yr,0.70
+age,1_to_2_yr,0.55
+age,2_to_3_yr,0.40
+age,3_to_5_yr,0.25
+age,5_plus_yr,0.10
+grade,A_like_new,1.00
+grade,B_minor_wear,0.85
+grade,C_works_visible_damage,0.60
+grade,D_major_fault,0.30
+grade,E_dead_or_parts,0.05
+

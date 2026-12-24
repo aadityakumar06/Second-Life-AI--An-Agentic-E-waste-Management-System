@@ -1,0 +1,49 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	identify(identify)
+	clarify(clarify)
+	safety_check(safety_check)
+	assess(assess)
+	estimate(estimate)
+	decide(decide)
+	action_repair(action_repair)
+	action_resell(action_resell)
+	action_donate(action_donate)
+	action_harvest(action_harvest)
+	action_recycle(action_recycle)
+	human_approval(human_approval)
+	impact(impact)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> identify;
+	action_donate --> human_approval;
+	action_harvest --> human_approval;
+	action_recycle --> human_approval;
+	action_repair --> human_approval;
+	action_resell --> human_approval;
+	assess --> estimate;
+	clarify --> identify;
+	decide -.-> action_donate;
+	decide -.-> action_harvest;
+	decide -.-> action_recycle;
+	decide -.-> action_repair;
+	decide -.-> action_resell;
+	estimate --> decide;
+	human_approval -.-> action_donate;
+	human_approval -.-> action_harvest;
+	human_approval -.-> action_recycle;
+	human_approval -.-> action_repair;
+	human_approval -.-> action_resell;
+	human_approval -.-> impact;
+	identify -.-> clarify;
+	identify -.-> safety_check;
+	safety_check -.-> action_recycle;
+	safety_check -.-> assess;
+	impact --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

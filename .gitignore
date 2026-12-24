@@ -1,0 +1,53 @@
+# --- Secrets & Environment Variables (NEVER commit these) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets.*
+credentials*.json
+*service_account*.json
+token.json
+
+# --- Local Databases & Backups (if ever added) ---
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.bak
+
+# --- Python & Virtual Environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# --- Testing, Tooling & Logs ---
+.pytest_cache/
+.coverage
+htmlcov/
+.langgraph_api/
+*.log
+
+# --- Editor & IDE Settings ---
+.vscode/
+.idea/
+
+# --- Live UI Outputs (avoid committing user-run data) ---
+outputs/UI_*.json
+# Uncomment below if you also do not want to commit simulated TC1-TC6 outputs:
+# outputs/*.json
+
+# --- OS Generated Files ---
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,9 @@
+partner_id,type,name,city,accepts
+P01,repair_shop,FixIt Mobile Care (simulated),Greater Noida,phones;tablets
+P02,repair_shop,LapDoc Services (simulated),Greater Noida,laptops
+P03,ngo,Vidya Devices Trust (simulated),Delhi,working laptops;tablets
+P04,ngo,Seniors Connect (simulated),Noida,working phones
+P05,recycler,GreenCycle E-Recyclers (simulated),Greater Noida,all e-waste;batteries
+P06,recycler,SafeLoop Recycling (simulated),Delhi,all e-waste
+P07,parts_buyer,PartsBazaar Refurb (simulated),Greater Noida,laptop parts;phone parts
+

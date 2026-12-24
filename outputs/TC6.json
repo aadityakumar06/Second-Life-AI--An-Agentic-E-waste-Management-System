@@ -1,0 +1,52 @@
+{
+  "case_id": "TC6",
+  "input_type": "part",
+  "device": {
+    "category": "laptop",
+    "device_class": null,
+    "part_type": "ram_stick",
+    "age_years": 4.0,
+    "confidence": 0.9
+  },
+  "hazard": {
+    "present": false,
+    "type": null,
+    "advice": null
+  },
+  "condition": {
+    "grade": "A",
+    "faults": [],
+    "damaged_parts": []
+  },
+  "estimates": {
+    "as_is_value_inr": null,
+    "repair_cost_inr": null,
+    "after_repair_value_inr": null,
+    "net_gain_inr": null,
+    "part_value_inr": 800
+  },
+  "harvest": {
+    "parts": [],
+    "total_value_inr": null
+  },
+  "decision": {
+    "path": "resell",
+    "reason": "This grade A loose component was routed to resell because its part value of Rs 800 meets the resale floor of at least Rs 300."
+  },
+  "action": {
+    "type": "resale_listing",
+    "partner_ids": [
+      "P07"
+    ],
+    "draft": "Title: RAM Stick - Grade A Condition\n\nDescription: For sale is a high-quality RAM stick in Grade A condition with no faults or defects. Tested and fully operational, this component is ideal for system upgrades or builds. Value-priced for quick sale.\n\nPrice: Rs 800"
+  },
+  "data_safety_checklist": [
+    "No personal data stored on this component."
+  ],
+  "approval": {
+    "status": "approved"
+  },
+  "impact": {
+    "weight_diverted_kg": 1.8
+  }
+}

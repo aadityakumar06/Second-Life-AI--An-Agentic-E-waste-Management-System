@@ -1,0 +1,58 @@
+{
+  "case_id": "TC2",
+  "input_type": "device",
+  "device": {
+    "category": "laptop",
+    "device_class": "laptop_budget",
+    "part_type": null,
+    "age_years": 8.0,
+    "confidence": 0.9
+  },
+  "hazard": {
+    "present": false,
+    "type": null,
+    "advice": null
+  },
+  "condition": {
+    "grade": "C",
+    "faults": [
+      "hinge_broken",
+      "slow_storage"
+    ],
+    "damaged_parts": []
+  },
+  "estimates": {
+    "as_is_value_inr": 2100,
+    "repair_cost_inr": 4850,
+    "after_repair_value_inr": 2975,
+    "net_gain_inr": -3975,
+    "part_value_inr": null
+  },
+  "harvest": {
+    "parts": [],
+    "total_value_inr": null
+  },
+  "decision": {
+    "path": "donate",
+    "reason": "This grade C laptop_budget with an as-is value of Rs 2,100 is below the resale floor, making it ideal for social donation."
+  },
+  "action": {
+    "type": "ngo_match",
+    "partner_ids": [
+      "P03"
+    ],
+    "draft": "Dear Vidya Devices Trust, We are reaching out to offer a laptop suitable for educational and functional use. Although it has a broken hinge and slow storage, it remains a valuable resource for learning and daily tasks. We would love to donate this device to support your mission and are happy to arrange a convenient pickup. Please let us know if you are interested."
+  },
+  "data_safety_checklist": [
+    "Back up your personal files and documents to external drive or cloud storage.",
+    "Sign out of all user accounts, email profiles, and web browsers.",
+    "Deauthorise paid software and DRM licenses (e.g. Adobe, Microsoft Office).",
+    "Reset the operating system using the secure drive-cleaning / wipe option."
+  ],
+  "approval": {
+    "status": "approved"
+  },
+  "impact": {
+    "weight_diverted_kg": 1.8
+  }
+}

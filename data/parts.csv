@@ -1,0 +1,11 @@
+part,fits,visible_in_photo,reusable_if,salvage_value_inr
+ram_stick,laptop,no,no physical damage,800
+ssd,laptop,no,no physical damage,1200
+laptop_battery,laptop,no,not swollen or leaking,600
+laptop_charger,laptop,yes,cable and plug intact,300
+laptop_screen,laptop,yes,no cracks or dead lines,1500
+phone_screen,phone,yes,no cracks,900
+phone_battery,phone,no,not swollen,250
+camera_module,phone,no,lens intact,400
+phone_charger,phone,yes,cable and plug intact,150
+
